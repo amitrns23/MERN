@@ -9,3 +9,5 @@ git congif --global color.ui auto
 >>Mandatory Commands:
 git init
 git remote add origin https://github.com/amitrns23/MERN.git
+
+git push --set-upstream origin master
