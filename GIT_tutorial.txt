@@ -1,0 +1,11 @@
+#Learning GIT
+
+>> for first time need to configure github in our system
+git config --global user.name "amitrns23"
+git config --global user.email "amitr.ns23@gmail.com"
+git congif --global color.ui auto
+
+
+>>Mandatory Commands:
+git init
+git remote add origin https://github.com/amitrns23/MERN.git
