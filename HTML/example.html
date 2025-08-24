@@ -51,6 +51,57 @@
         alt="Square" />
 </map>
 
+
+<h1>HTML Table Tags</h1>
+<table border="1">
+    <caption>Here is my example table</caption>
+    <colgroup>
+        <col span=1 style="background-color: aquamarine;" />
+    </colgroup>
+    <thead>
+        <!-- tr: table row -->
+        <tr>
+            <!-- th: table heading -->
+            <th>HeaderCol1</th>
+            <th>HeaderCol2</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <!-- td: table data(column) -->
+            <td>body1</td>
+            <td>body2</td>
+        </tr>
+        <tr>
+            <td rowspan="2">body3</td>
+            <td>body4</td>
+        </tr>
+        <tr>
+            <td>body5</td>
+            <td>body6</td>
+        </tr>
+        <tr>
+            <td colspan="2">body7</td>
+            <td>body8</td>
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+            <td>Footer1</td>
+            <td>Footer2</td>
+        </tr>
+    </tfoot>
+</table>
+
+
+<h1>HTML FORM Tags</h1>
+<form action="">
+    <label for="firstname">First Name:</label>
+<input type="text" name="firstname" id="firstname"/> <br/>
+    <label for="lastname"> Last Name:</label>
+ <input type="text" name="lastname" id="lastname"/> <br/> 
+</form> 
+
 </body>
 
 </html>
