@@ -95,12 +95,20 @@
 
 
 <h1>HTML FORM Tags</h1>
-<form action="">
-    <label for="firstname">First Name:</label>
-<input type="text" name="firstname" id="firstname"/> <br/>
-    <label for="lastname"> Last Name:</label>
- <input type="text" name="lastname" id="lastname"/> <br/> 
-</form> 
+<form>
+  <fieldset>
+    <legend>Personal Information</legend>
+    <label for="fname">First name:</label>
+    <input type="text" id="fname" name="fname"><br><br>
+    <label for="lname">Last name:</label>
+    <input type="text" id="lname" name="lname"><br><br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email">
+  </fieldset>
+  <br>
+  <input type="submit" value="Submit">
+</form>
+
 
 </body>
 
